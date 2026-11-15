@@ -14,7 +14,9 @@ This project is built as a static front-end website using HTML, CSS, and JavaScr
 
 ## Live demo
 
-Open `index.html` in a browser to view the site locally.
+[View the live portfolio](https://amalkaji-mca.github.io/Portfolio/)
+
+You can also open `index.html` in a browser to view the site locally.
 
 ## Project structure
 
@@ -57,7 +59,7 @@ Note: Keep the `assets` folder in the same directory as `index.html` so that ima
 
 ## About the author
 
-Amal K Aji is a cybersecurity specialist and software engineer currently pursuing an Integrated MCA at Amal Jyothi College of Engineering, Kanjirappally, Kerala. His work spans network security, cloud infrastructure, cyber defense, generative AI, and application development.
+Amal K Aji is a cybersecurity specialist and software engineer currently pursuing an Integrated MCA at Amal Jyothi College of Engineering (2026–2031) in Kanjirappally, Kerala. His work spans network security, cyber defense, cloud infrastructure, and generative AI.
 
 ## Contact
 
