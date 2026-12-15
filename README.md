@@ -1,73 +1,28 @@
-# Amal K Aji | Portfolio
+# Amal K Aji · 3D Developer Portfolio
 
-A modern personal portfolio website for Amal K Aji, showcasing cybersecurity expertise, software engineering work, research interests, certificates, and contact details.
+A scroll-driven 3D gamer room in red and violet. Scroll to fly the camera through the room:
+Home → About (laptop) → Projects (big wall screen) → Certificates (framed wall) → Contact (phone).
 
-This project is built as a static front-end website using HTML, CSS, and JavaScript, with a dynamic animated layout and interactive sections.
+## Run it
+- Double-click `index.html` (works offline, everything is bundled), or
+- serve the folder: `python3 -m http.server` then open http://localhost:8000
 
-## Overview
+## Deploy
+Upload the whole folder to GitHub Pages (replace the old site files). `google7e6e61343859e184.html` is kept for Search Console verification.
 
-- Cybersecurity and network defense focus
-- Android and Flutter development
-- Machine learning and AI product work
-- Portfolio sections for work, skills, certificates, and contact
-- Responsive design with animated UI effects
+## Structure
+- `index.html` page markup
+- `css/style.css` UI, nav, captions, custom cursor (blue pointer, green + border on click)
+- `js/main.js` scene, camera path, content (projects, certificates, timeline, contact)
+- `js/three.min.js` three.js r128 (local copy)
+- `js/photo-data.js` your photo embedded for the laptop screen texture
+- `assets/` photo, resume PDF, fonts (Orbitron, Rajdhani)
 
-## Live demo
+## Edit your content
+Open `js/main.js`. The `projects`, `certs` and `timeline` arrays at the top hold all text.
+Phone details are in `drawPhone()`, the contact buttons are in `index.html`.
 
-[View the live portfolio](https://amalkaji-mca.github.io/Portfolio/)
-
-You can also open `index.html` in a browser to view the site locally.
-
-## Project structure
-
-```text
-Portfolio/
-├── assets/
-│   ├── photo.png
-│   ├── Amal_K_Aji_Resume.pdf
-│   └── ...
-├── index.html
-├── style.css
-├── script.js
-├── README.md
-└── .gitignore
-```
-
-## Run locally
-
-1. Clone the repository.
-2. Open the project folder.
-3. Launch `index.html` in your browser.
-
-Note: Keep the `assets` folder in the same directory as `index.html` so that images, resume files, and other media load correctly.
-
-## Features
-
-- Interactive tabbed navigation
-- Animated hero section with dynamic typed text
-- 3D-style portfolio cards and motion effects
-- Skills visualisation ring
-- Certificate filtering
-- Copy-to-clipboard contact details
-- Contact form UI for inquiries
-
-## Tech stack
-
-- HTML
-- CSS
-- JavaScript
-
-## About the author
-
-Amal K Aji is a cybersecurity specialist and software engineer currently pursuing an Integrated MCA at Amal Jyothi College of Engineering (2026–2031) in Kanjirappally, Kerala. His work spans network security, cyber defense, cloud infrastructure, and generative AI.
-
-## Contact
-
-- Email: amalkunnumpurth@gmail.com
-- Phone: +91 8848950660
-- LinkedIn: https://www.linkedin.com/in/amal-k-aji-nyxara-in/
-- Location: Kanjirappally, Kerala, India
-
-## License
-
-This project is for personal portfolio use and is not currently configured with a formal open-source license.
+## Performance notes
+The room lighting is baked into textures, so there are only 4 real-time lights and no shadow maps.
+The project list is one pre-rendered texture that scrolls with no redraws, the page renders only
+while something moves, and resolution drops automatically if a device is slow.
